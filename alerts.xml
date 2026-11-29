@@ -6,7 +6,14 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 05:19:45 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 06:55:40 +0000</lastBuildDate>
+<item>
+<title>Growing mystery of suspected energy attacks draws US concern</title>
+<link>https://apnews.com/article/health-government-and-politics-51ebd4f82664aacc5394c1863cd6a5f2</link>
+<guid isPermaLink="false">alert-4649</guid>
+<pubDate>Sun, 23 May 2021 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;AP News · United States&lt;/i&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Havana syndrome: no evidence of “Russian sonic weapons”, but the controversy continues</title>
 <link>https://www.queryonline.it/2024/04/01/sindrome-dellavana-nessuna-evidenza-di-armi-soniche-russe-ma-la-polemica-continua/</link>
@@ -408,15 +415,6 @@ ORDER REGARDING PENDING MOTIONS:&lt;/p&gt;</description>
 <description>&lt;p&gt;&lt;i&gt;CourtListener · ORD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry  filed 2026-11-19 in McCray v. United States of America (ord):
 
 Order on Motion for Reconsideration&lt;/p&gt;</description>
-</item>
-<item>
-<title>New filing in McCray v. United States of America: JUDGMENT:</title>
-<link>https://www.courtlistener.com/docket/73483750/mccray-v-united-states/#entry-45</link>
-<guid isPermaLink="false">alert-4403</guid>
-<pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;CourtListener · ORD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 45 filed 2026-11-19 in McCray v. United States of America (ord):
-
-JUDGMENT:&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
