@@ -6,7 +6,14 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 14:56:01 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 05:19:45 +0000</lastBuildDate>
+<item>
+<title>Havana syndrome: no evidence of “Russian sonic weapons”, but the controversy continues</title>
+<link>https://www.queryonline.it/2024/04/01/sindrome-dellavana-nessuna-evidenza-di-armi-soniche-russe-ma-la-polemica-continua/</link>
+<guid isPermaLink="false">alert-4645</guid>
+<pubDate>Mon, 01 Apr 2024 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Query Online · Italy · translated from Italian&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: Sindrome dell’Avana: nessuna evidenza di “armi soniche russe”, ma la polemica continua&lt;/p&gt;</description>
+</item>
 <item>
 <title>New filing in MILLER v. HEGSETH: Notice of Appearance</title>
 <link>https://www.courtlistener.com/docket/73580690/miller-v-hegseth/#entry-21</link>
@@ -410,13 +417,6 @@ Order on Motion for Reconsideration&lt;/p&gt;</description>
 <description>&lt;p&gt;&lt;i&gt;CourtListener · ORD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 45 filed 2026-11-19 in McCray v. United States of America (ord):
 
 JUDGMENT:&lt;/p&gt;</description>
-</item>
-<item>
-<title>The House is sitting on the evidence about pulsed microwave attacks</title>
-<link>https://thehill.com/opinion/national-security/6167921-the-house-is-sitting-on-the-evidence-about-pulsed-microwave-attacks/</link>
-<guid isPermaLink="false">alert-4393</guid>
-<pubDate>Mon, 26 Oct 2026 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;The Hill · United States&lt;/i&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
