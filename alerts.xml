@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 08:55:56 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 11:25:40 +0000</lastBuildDate>
+<item>
+<title>Compact Fusion, Plasma Weapons, and the Clandestine Aerospace Ecosystem: An Open-Source Intelligence Investigation</title>
+<link>https://doi.org/10.5281/zenodo.21864632</link>
+<guid isPermaLink="false">alert-4807</guid>
+<pubDate>Sun, 09 Aug 2026 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Zenodo (CERN European Organization for Nuclear Research)&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Group SMTR
+
+This report presents the findings of a multi-phase open-source intelligence (OSINT) investigation into the development, classification, and global proliferation of compact fusion technology based on Field-Reversed Configuration (FRC) plasma physics. The investigation, conducted over 48…&lt;/p&gt;</description>
+</item>
 <item>
 <title>'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies</title>
 <link>https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies</link>
@@ -416,13 +425,6 @@ The U.S. Department of Defense has been testing a device for more than a year th
 <guid isPermaLink="false">alert-4502</guid>
 <pubDate>Thu, 19 Nov 2026 04:32:52 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Connected Minds · United States · video&lt;/i&gt;&lt;/p&gt;&lt;p&gt;#ai #shorts #viral #havanasyndrome&lt;/p&gt;</description>
-</item>
-<item>
-<title>The US intelligence community declassified a report with conclusions about the “Havana syndrome”</title>
-<link>https://www.golosameriki.com/a/havana-syndrom-not-caused-by-foreign-adversaries/6985676.html</link>
-<guid isPermaLink="false">alert-4498</guid>
-<pubDate>Thu, 02 Mar 2023 08:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Голос Америки · Russia · translated from Russian&lt;/i&gt;&lt;/p&gt;&lt;p&gt;According to declassified data released on Wednesday, an extensive investigation by U.S. intelligence has concluded that it is &amp;quot;very unlikely&amp;quot; that a foreign adversary is responsible for the &amp;quot;Havana syndrome&amp;quot; diseases that have affected U.S. diplomats and intelligence officials around the…&lt;/p&gt;&lt;p&gt;Original title: Разведсообщество США рассекретило доклад с выводами о «гаванском синдроме»&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

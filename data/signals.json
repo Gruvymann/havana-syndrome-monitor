@@ -1,1 +1,1 @@
-[]
+[{"dimension":"Person / org","key":"60 Minutes","name":"60 Minutes","recent":8,"usual":1.3,"ratio":6.2,"series":[0,0,0,0,0,2,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,0,3,0,2,2,2,6,0],"id":"Person / org:60 Minutes:2026-12-01"},{"dimension":"Topic","key":"Device / weapon","name":"Device / weapon","recent":18,"usual":5.8,"ratio":3.1,"series":[2,1,2,2,2,0,2,0,1,1,3,3,1,2,2,1,6,0,0,0,4,1,0,5,5,0,4,4,5,9,4],"id":"Topic:Device / weapon:2026-12-01"}]
