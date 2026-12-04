@@ -6,7 +6,19 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 02:55:22 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 05:32:35 +0000</lastBuildDate>
+<item>
+<title>Press – Page 30 – Committee on Homeland Security</title>
+<link>https://homeland.house.gov/press/page/30/</link>
+<guid isPermaLink="false">alert-4890</guid>
+<pubDate>Thu, 24 Sep 2015 00:23:18 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;House Homeland Security Committee (.gov) · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;News
+April 2024
+04/17/24
+Chairman Green on Democrat-Led Senate Refusing to Hold Mayorkas Impeachment Trial: Senate, Like Secretary Mayorkas, Has Failed Its Constitutional Duty
+04/17/24
+House Homeland Security Republicans Hold Secretary Mayorkas Accountable for Woefully Inadequate FY25 DHS Budget…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Congressional Record (2026-12-02, p. S5924 #4): Executive And Other Communications</title>
 <link>https://www.govinfo.gov/app/details/CREC-2026-12-02/CREC-2026-12-02-pt1-PgS5924-4</link>
@@ -425,15 +437,6 @@ The U.S. State Department has officially confirmed at a briefing that a number o
 <guid isPermaLink="false">alert-4580</guid>
 <pubDate>Tue, 13 Jan 2026 08:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Е1.ру · Russia · translated from Russian&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: США тайно заполучили и испытали оружие, вызывающее опасную болезнь: новости 13 января&lt;/p&gt;</description>
-</item>
-<item>
-<title>Salemi v. City of Carlsbad</title>
-<link>https://www.courtlistener.com/docket/71869419/salemi-v-city-of-carlsbad/</link>
-<guid isPermaLink="false">alert-4579</guid>
-<pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;District Court, S.D. California · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Salemi v. City of Carlsbad — District Court, S.D. California, docket 3:25-cv-02934.
-Nature of suit: Civil Rights: Other. Cause: 42:1983bv  Bivens Non-Prisoner.
-Parties: Salemi, City of Carlsbad&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
