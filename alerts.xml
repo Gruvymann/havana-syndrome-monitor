@@ -6,7 +6,32 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 08:55:59 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 11:32:30 +0000</lastBuildDate>
+<item>
+<title>“A kettle on steroids”: how music scoring can undermine the impartiality of investigative podcasts</title>
+<link>https://doi.org/10.14453/rdr.2682</link>
+<guid isPermaLink="false">alert-4906</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;RadioDoc Review&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Kudasheva R
+
+Investigative podcasts are expected to stay impartial while keeping the emotional charge that keeps the listeners entertained. In audio formats a lot of the emotional charge can be carried by the sound and the music. This review examines how the score and sound design of The Sound:…&lt;/p&gt;</description>
+</item>
+<item>
+<title>Intelligence Briefing for the 'British Army'</title>
+<link>https://doi.org/10.5281/zenodo.21711725</link>
+<guid isPermaLink="false">alert-4907</guid>
+<pubDate>Tue, 29 Apr 2025 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Zenodo (CERN European Organization for Nuclear Research)&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Earth So, Ireland RoGBaN, London Tf et al.
+
+This document is an Intelligence Briefing for the &amp;#x27;British Army&amp;#x27;, authored by Graham Edwin Wilkins (CEL), a &amp;#x27;UK&amp;#x27; government agent working for Transport for London (de jure), on 1 February 2024, from Sri Racha, Thailand. It constitutes a comprehensive…&lt;/p&gt;</description>
+</item>
+<item>
+<title>DSIAC Webinar: "High-Power, Radio Frequency/Microwave-Directed Energy Weapon Effects"</title>
+<link>https://www.youtube.com/watch?v=HUVyrR3J8z8</link>
+<guid isPermaLink="false">alert-4894</guid>
+<pubDate>Tue, 30 Jul 2019 17:35:39 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Defense Systems Information Analysis Center · United States · video&lt;/i&gt;&lt;/p&gt;&lt;p&gt;This webinar will introduce directed energy weapons (DEWs) and their effects – specifically, high-power, radio frequency/microwave (HPM) DEWs. The presentation will cover what HPM weapons are, the types of weapons – narrowband and wideband, how the weapons are similar to, but different from…&lt;/p&gt;</description>
+</item>
 <item>
 <title>Press – Page 30 – Committee on Homeland Security</title>
 <link>https://homeland.house.gov/press/page/30/</link>
@@ -413,30 +438,6 @@ Snopes…&lt;/p&gt;</description>
 <guid isPermaLink="false">alert-4600</guid>
 <pubDate>Mon, 14 Jun 2021 02:02:15 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>New filing in Salemi v. City of Carlsbad: Response in Opposition to Motion</title>
-<link>https://www.courtlistener.com/docket/71869419/salemi-v-city-of-carlsbad/#entry-98</link>
-<guid isPermaLink="false">alert-4584</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;CourtListener · CASD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 98 filed 2026-11-25 in Salemi v. City of Carlsbad (casd):
-
-Response in Opposition to Motion&lt;/p&gt;</description>
-</item>
-<item>
-<title>Havana Syndrome: State Department Confirms Mysterious Attacks on Diplomats</title>
-<link>https://www.youtube.com/watch?v=A4sXlC4cR-U</link>
-<guid isPermaLink="false">alert-4582</guid>
-<pubDate>Thu, 19 Aug 2021 16:46:08 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Самый сок 2 · Russia · translated from Russian · video&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Credit: der_Weide
-The U.S. State Department has officially confirmed at a briefing that a number of government employees were subjected to an unknown attack that caused the corresponding symptoms. Many people note the obvious fact that only employees of American diplomatic missions and only where…&lt;/p&gt;&lt;p&gt;Original title: Гаванский синдром: Госдеп подтвердил загадочные атаки на своих дипломатов&lt;/p&gt;</description>
-</item>
-<item>
-<title>U.S. Secretly Gets and Tests Weapons That Cause Dangerous Disease: January 13 News</title>
-<link>https://www.e1.ru/text/incidents/2026/01/13/76213919/</link>
-<guid isPermaLink="false">alert-4580</guid>
-<pubDate>Tue, 13 Jan 2026 08:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Е1.ру · Russia · translated from Russian&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: США тайно заполучили и испытали оружие, вызывающее опасную болезнь: новости 13 января&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
