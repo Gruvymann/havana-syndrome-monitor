@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 20:56:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 05:31:29 +0000</lastBuildDate>
+<item>
+<title>New filing in McCray v. United States of America: Case Appealed to Court of Appeals for the Ninth Circuit.</title>
+<link>https://www.courtlistener.com/docket/73483750/mccray-v-united-states/#entry-487955707</link>
+<guid isPermaLink="false">alert-4937</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;CourtListener · ORD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry  filed 2026-12-04 in McCray v. United States of America (ord):
+
+Case Appealed to Court of Appeals for the Ninth Circuit. Case Number 26-7922 assigned.&lt;/p&gt;</description>
+</item>
 <item>
 <title>The Pentagon bought device linked to the Havana Syndrome, reports CNN; it could be the cause of mysterious diseases in spies</title>
 <link>https://www.eluniversal.com.mx/mundo/el-pentagono-compro-dispositivo-ligado-al-sindrome-de-la-habana-reporta-cnn-podria-ser-la-causa-de-misteriosas-dolencias-en-espias/</link>
@@ -423,23 +432,6 @@ On January 10, the White House spokesman, Karoline Leavitt, reposted in the last
 <description>&lt;p&gt;&lt;i&gt;International Journal of Social Sciences&lt;/i&gt;&lt;/p&gt;&lt;p&gt;TSUKERMAN I
 
 Introduction. Europe is increasingly exposed to synchronised hybrid campaigns in which physical disruption, legal pressure, and information manipulation operate as an integrated system. While existing research has examined critical infrastructure interference, lawfare, and…&lt;/p&gt;</description>
-</item>
-<item>
-<title>Concussions Articles</title>
-<link>https://www.snopes.com/tag/concussion/</link>
-<guid isPermaLink="false">alert-4608</guid>
-<pubDate>Wed, 18 Oct 2017 22:58:15 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Snopes · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Snopes
-Now available in the app store!
-Open
-Log in to activate your ad-free access.
-It looks like you might have a Snopes membership! Log in to enjoy your ad-free experience.
-Log In
-From Snopes
-You&amp;#x27;re browsing with fewer ads for the next 24 hours, thanks to our sponsor
-.
-Learn more →
-Snopes…&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
