@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 02:56:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 05:39:51 +0000</lastBuildDate>
+<item>
+<title>New filing in Salemi v. City of Carlsbad: Reply to Response to Motion</title>
+<link>https://www.courtlistener.com/docket/71869419/salemi-v-city-of-carlsbad/#entry-102</link>
+<guid isPermaLink="false">alert-5709</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;CourtListener · CASD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 102 filed 2026-12-10 in Salemi v. City of Carlsbad (casd):
+
+Reply to Response to Motion&lt;/p&gt;</description>
+</item>
 <item>
 <title>H.R.11244 - Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027</title>
 <link>https://www.congress.gov/bill/119th-congress/house-bill/11244/text</link>
@@ -398,15 +407,6 @@ Mark Pulmeropolous woke up in his hotel room with a rotten head in the ear. I fe
 <guid isPermaLink="false">alert-5058</guid>
 <pubDate>Sun, 15 Feb 2026 08:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;自由時報 · Taiwan · translated from Chinese&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: 「哈瓦那症候群」掀疑雲！挪威測試微波武器 竟現類似神經系統症狀&lt;/p&gt;</description>
-</item>
-<item>
-<title>The Strange Case of the Havana ‘Sonic Attacks’</title>
-<link>https://doi.org/10.13169/intejcubastud.11.1.0024</link>
-<guid isPermaLink="false">alert-5055</guid>
-<pubDate>Mon, 01 Jul 2019 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;International Journal of Cuban Studies&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Kirk JM
-
-This article analyses the saga of the alleged ‘sonic attacks’ directed against US diplomats between 2016 and 2018. It summarises the key developments, and examines the various theories put forward to explain the phenomenon. Analyses by major science- and medicine-based journals are…&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
