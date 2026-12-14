@@ -6,7 +6,14 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 16:48:59 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 01:21:54 +0000</lastBuildDate>
+<item>
+<title>Up to Cuba FBI team to investigate EU boat attack</title>
+<link>https://www.jornada.com.mx/noticia/2026/04/02/mundo/arriba-a-cuba-equipo-de-fbi-para-investigar-ataque-de-lancha-de-eu</link>
+<guid isPermaLink="false">alert-5872</guid>
+<pubDate>Thu, 02 Apr 2026 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;La Jornada · Mexico · translated from Spanish&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: Arriba a Cuba equipo de FBI para investigar ataque de lancha de EU&lt;/p&gt;</description>
+</item>
 <item>
 <title>Austria investigates possible attack on U.S. diplomats with radio wave weapons</title>
 <link>https://focus.ua/world/488238-v-avstrii-rassleduyut-vozmozhnoe-napadenie-na-amerikanskih-diplomatov-s-pomoshchyu-radiovolnovogo-oruzhiya</link>
@@ -401,15 +408,6 @@ U.S. President Trump argued that a new and confidential American weapon was used
 <guid isPermaLink="false">alert-5361</guid>
 <pubDate>Tue, 02 Apr 2024 07:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;כאן 11 · Israel · translated from Hebrew&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: תחקיר חושף: רוסיה תקפה דיפלומטים אמריקנים בעזרת נשק גלי קול&lt;/p&gt;</description>
-</item>
-<item>
-<title>New filing in HOGG v. UNITED STATES DEPARTMENT OF STATE: Reply to opposition to motion</title>
-<link>https://www.courtlistener.com/docket/70580108/hogg-v-united-states-department-of-state/#entry-26</link>
-<guid isPermaLink="false">alert-5346</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;CourtListener · DCD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 26 filed 2026-12-08 in HOGG v. UNITED STATES DEPARTMENT OF STATE (dcd):
-
-Reply to opposition to motion&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
