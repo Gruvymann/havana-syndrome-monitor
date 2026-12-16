@@ -1,6 +1,6 @@
 # Havana Syndrome Monitor dataset
 
-Updated 2026-12-16T05:11:36.201296+00:00. 5276 items. https://gruvymann.github.io/havana-syndrome-monitor/
+Updated 2026-12-16T06:08:27.399156+00:00. 5277 items. https://gruvymann.github.io/havana-syndrome-monitor/
 
 No license has been granted for reuse yet. Headlines and the linked articles remain the property of their publishers; the dataset holds titles, links, dates and automatically generated labels only (no article text).
 
