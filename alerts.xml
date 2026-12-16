@@ -6,7 +6,14 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 02:09:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 05:11:38 +0000</lastBuildDate>
+<item>
+<title>H. R. 11244</title>
+<link>https://www.congress.gov/119/bills/hr11244/BILLS-119hr11244ih.pdf</link>
+<guid isPermaLink="false">alert-6029</guid>
+<pubDate>Fri, 11 Sep 2026 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>H. R. 8800</title>
 <link>https://www.congress.gov/119/bills/hr8800/BILLS-119hr8800eh.pdf</link>
@@ -405,15 +412,6 @@ The…&lt;/p&gt;</description>
 <guid isPermaLink="false">alert-5710</guid>
 <pubDate>Thu, 02 Mar 2023 08:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Aerzteblatt.de · Germany · translated from German&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: US-Geheimdienste: Havanna-Syndrom nicht Folge ausländischer Angriffe&lt;/p&gt;</description>
-</item>
-<item>
-<title>New filing in Salemi v. City of Carlsbad: Reply to Response to Motion</title>
-<link>https://www.courtlistener.com/docket/71869419/salemi-v-city-of-carlsbad/#entry-102</link>
-<guid isPermaLink="false">alert-5709</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;CourtListener · CASD · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Docket entry 102 filed 2026-12-10 in Salemi v. City of Carlsbad (casd):
-
-Reply to Response to Motion&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
