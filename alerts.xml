@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 08:08:40 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 11:38:32 +0000</lastBuildDate>
+<item>
+<title>“Havana syndrome”: diplomats and employees of US intelligence agencies poisoned with a secret weapon</title>
+<link>https://tsn.ua/ru/exclusive/gavanskiy-sindrom-diplomatov-i-sotrudnikov-specsluzhb-ssha-otravili-sekretnym-oruzhiem-2548600.html</link>
+<guid isPermaLink="false">alert-6105</guid>
+<pubDate>Tue, 02 Apr 2024 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;ТСН · Ukraine · translated from Russian&lt;/i&gt;&lt;/p&gt;&lt;p&gt;“Havana syndrome”: diplomats and employees of US intelligence agencies poisoned with a secret weapon
+The military expert believes that the Russians could bring dangerous weapons to Europe under the cover of diplomatic cargo.
+American intelligence does not confirm the assumption that the so-called…&lt;/p&gt;&lt;p&gt;Original title: &amp;quot;Гаванский синдром&amp;quot;: дипломатов и сотрудников спецслужб США отравили секретным оружием&lt;/p&gt;</description>
+</item>
 <item>
 <title>Havana Syndrome: Why U.S. Diplomats Accuse Russia of Using Secret Weapons</title>
 <link>https://russian7.ru/post/gavanskiy-sindrom-pochemu-amerikansk/</link>
@@ -401,13 +410,6 @@ After the U.S. military operation in Venezuela in early January 2026, numerous r
 <guid isPermaLink="false">alert-5762</guid>
 <pubDate>Mon, 12 Jan 2026 08:00:00 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;WP Tech · Poland · translated from Polish&lt;/i&gt;&lt;/p&gt;&lt;p&gt;The course of the American attack on Venezuela and the capture of dictator Nicolas Maduro is primarily known from official American sources. For this reason, it is worth approaching a lot of information with a distance – Donald Trump&amp;#x27;s administration controls the transmission, creating a picture of…&lt;/p&gt;&lt;p&gt;Original title: &amp;quot;Głowa eksplodowała mi od środka&amp;quot;. Czym jest i jak działa broń soniczna?&lt;/p&gt;</description>
-</item>
-<item>
-<title>Invisible attacks with microwave weapons. The U.S. is preparing an answer.</title>
-<link>https://cyfrowa.rp.pl/technologie/art18196741-ataki-niewidzialna-bronia-mikrofalowa-usa-szykuja-odpowiedz</link>
-<guid isPermaLink="false">alert-5760</guid>
-<pubDate>Mon, 17 May 2021 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Rzeczpospolita · Poland · translated from Polish&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: Ataki niewidzialną bronią mikrofalową. USA szykują odpowiedź&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
