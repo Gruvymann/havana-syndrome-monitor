@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 11:03:54 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:33:18 +0000</lastBuildDate>
+<item>
+<title>A biophysical perspective on microwave-induced neurobiological effects</title>
+<link>https://doi.org/10.1016/j.bpj.2026.11.015</link>
+<guid isPermaLink="false">alert-6339</guid>
+<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;Biophysical Journal&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Chen E, Chen W, Zhang J et al.
+
+Microwave radiation interacts with the nervous system through a cascade of electromagnetic, thermal, and mechanical perturbations that drive a broad range of neurobiological responses. Although exposure guidelines are based on specific absorption rate (SAR),…&lt;/p&gt;</description>
+</item>
 <item>
 <title>SFRC Chairman Menendez Statement on President Joe Biden Signing HAVANA Act into Law</title>
 <link>https://www.foreign.senate.gov/press/dem/release/sfrc-chairman-menendez-statement-on-president-joe-biden-signing-havana-act-into-law</link>
@@ -390,13 +399,6 @@ Tucker Carlson claimed on Wednesday that former Trump administration official Jo
 <guid isPermaLink="false">alert-5999</guid>
 <pubDate>Sun, 11 Oct 2026 21:57:50 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Havana syndrome, electromagnetic wave weapons may be blunted...</title>
-<link>https://www.yna.co.kr/view/AKR20230331116600009</link>
-<guid isPermaLink="false">alert-5992</guid>
-<pubDate>Fri, 31 Mar 2023 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;연합뉴스 · South Korea · translated from Korean&lt;/i&gt;&lt;/p&gt;&lt;p&gt;(Seoul=University News) Kang Jin-wook journalist = The U.S. diplomatic representatives and information members who have been given abroad were publicly the U.S. government’s confidentiality statement that may be caused by an electronic attack that may cause the U.S. military health over the cause…&lt;/p&gt;&lt;p&gt;Original title: 아바나 증후군, 전자기파 무기 탓일 수도…美기밀문건 공개&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
