@@ -6,7 +6,16 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 17:03:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 19:21:59 +0000</lastBuildDate>
+<item>
+<title>[2021-01-14] Shaheen, Bipartisan Group of Senators Call on Pompeo to...</title>
+<link>https://www.shaheen.senate.gov/news/press/shaheen-bipartisan-group-of-senators-call-on-pompeo-to-detail-how-administration-will-respond-to-findings-of-havana-syndrome-report</link>
+<guid isPermaLink="false">alert-6342</guid>
+<pubDate>Thu, 14 Jan 2021 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;U.S. Senator Jeanne Shaheen (.gov) · United States&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Shaheen, Bipartisan Group of Senators Call on Pompeo to Detail How Administration Will Respond to Findings of Havana Syndrome Report
+**Shaheen has stood by these government employees and their families, spearheading legislative efforts to provide them benefits**
+**On the TODAY Show, Shaheen…&lt;/p&gt;</description>
+</item>
 <item>
 <title>A biophysical perspective on microwave-induced neurobiological effects</title>
 <link>https://doi.org/10.1016/j.bpj.2026.11.015</link>
@@ -391,13 +400,6 @@ Tucker Carlson claimed on Wednesday that former Trump administration official Jo
 <link>https://www.congress.gov/119/bills/hr11244/BILLS-119hr11244ih.pdf</link>
 <guid isPermaLink="false">alert-6029</guid>
 <pubDate>Fri, 11 Sep 2026 07:00:00 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>H. R. 8800</title>
-<link>https://www.congress.gov/119/bills/hr8800/BILLS-119hr8800eh.pdf</link>
-<guid isPermaLink="false">alert-5999</guid>
-<pubDate>Sun, 11 Oct 2026 21:57:50 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
 </item>
 </channel>
