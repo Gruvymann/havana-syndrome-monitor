@@ -6,7 +6,14 @@
 <atom:link href="https://gruvymann.github.io/havana-syndrome-monitor/alerts.xml" rel="self" type="application/rss+xml"/>
 <description>Government, court and research items plus high-signal headlines.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 01:21:37 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:03:29 +0000</lastBuildDate>
+<item>
+<title>Secret and mysterious weapon: the "Havana Syndrome" now strikes Washington</title>
+<link>https://korii.slate.fr/et-caetera/arme-secrete-mal-mysterieux-syndrome-havane-frappe-desormais-washington</link>
+<guid isPermaLink="false">alert-6744</guid>
+<pubDate>Tue, 04 May 2021 07:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;i&gt;korii. · France · translated from French&lt;/i&gt;&lt;/p&gt;&lt;p&gt;Original title: Arme secrète et mal mystérieux: le «syndrome de La Havane» frappe désormais Washington&lt;/p&gt;</description>
+</item>
 <item>
 <title>New filing in MILLER v. HEGSETH: Dismiss</title>
 <link>https://www.courtlistener.com/docket/73580690/miller-v-hegseth/#entry-23</link>
@@ -398,14 +405,6 @@ Washington, D.C.—In a bipartisan effort to support American public servants wh
 <guid isPermaLink="false">alert-6330</guid>
 <pubDate>Sun, 30 May 2021 13:45:47 +0000</pubDate>
 <description>&lt;p&gt;&lt;i&gt;Congress.gov · United States&lt;/i&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Havana syndrome? Scientific experts claim that there is no evidence of the sonic attacks.</title>
-<link>https://www.youtube.com/watch?v=bWwsJq_kpa8</link>
-<guid isPermaLink="false">alert-6311</guid>
-<pubDate>Mon, 13 Sep 2021 17:37:16 +0000</pubDate>
-<description>&lt;p&gt;&lt;i&gt;Cubadebate · Mexico · translated from Spanish · video&lt;/i&gt;&lt;/p&gt;&lt;p&gt;A group of experts from the Cuban Academy of Sciences presented an assessment of the unidentified health incidents that affected United States employees and their families in Havana during 2016.
-Dr. Mitchell Valdés-Sosa, Director General of the Cuba Neuroscience Centre, said that after five years,…&lt;/p&gt;&lt;p&gt;Original title: ¿Síndrome de La Habana? Expertos científicos afirman que NO HAY evidencia de los &amp;quot;ataques sónicos&amp;quot;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
